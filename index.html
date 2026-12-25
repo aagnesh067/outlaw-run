@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318120c'/%3E%3Cpath d='M6 22L12 10h8l6 12h-4l-4-8h-4l-4 8z' fill='%23f09538'/%3E%3C/svg%3E">
+<title>WASTELAND RUN — Grand Senora Canyon</title>
+<link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+<canvas id="game-canvas"></canvas>
+
+<!-- Preserved Hidden File Inputs for Custom RDR2 MP3 Soundtrack & SFX -->
+<input type="file" id="audio-multi-input" class="hidden-file-input" accept="audio/*" multiple>
+<input type="file" id="audio-enter-input" class="hidden-file-input" accept="audio/*">
+<input type="file" id="audio-pickup-input" class="hidden-file-input" accept="audio/*">
+<input type="file" id="audio-hit-input" class="hidden-file-input" accept="audio/*">
+
+<!-- Loading Screen -->
+<div id="loading-screen">
+  <h1 class="load-title">WASTELAND RUN</h1>
+  <div class="load-sub">Grand Senora Canyon</div>
+  <div class="load-bar-track"><div class="load-bar-fill" id="load-bar-fill"></div></div>
+  <div class="load-status" id="load-status">Initializing WebGL2 renderer...</div>
+</div>
+
+<!-- Cinematic Main Menu / ENTER GAME Screen -->
+<div id="enter-overlay">
+  <div class="hero-brand">
+    <div class="hero-kicker">Grand Senora Desert Circuit &bull; Vehicular Combat</div>
+    <h1 class="hero-title">WASTELAND RUN<span>HIGH DESERT EDITION</span></h1>
+  </div>
+
+  <div class="menu-bottom-row">
+    <div class="menu-actions">
+      <div class="menu-secondary-row" style="margin-bottom:2px;">
+        <button class="btn-ghost active-chip" id="mode-solo-btn" type="button">Solo Race</button>
+        <button class="btn-ghost" id="mode-online-btn" type="button">Online Friends</button>
+      </div>
+      <div class="driver-picker-row" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
+        <button class="btn-ghost driver-chip active-chip" data-driver="arthur" type="button">Arthur Morgan</button>
+        <button class="btn-ghost driver-chip" data-driver="doom" type="button">Dr. Doom</button>
+        <button class="btn-ghost driver-chip" data-driver="heather" type="button">Heather Mason</button>
+        <button class="btn-ghost driver-chip" data-driver="leon" type="button">Leon Kennedy</button>
+      </div>
+      <button class="btn-primary" id="enter-game-btn" type="button">ENTER GAME</button>
+      <div class="menu-secondary-row">
+        <button class="btn-ghost" id="open-settings-btn" type="button">Settings</button>
+        <button class="btn-ghost" id="open-controls-btn" type="button">Controls</button>
+        <button class="btn-ghost" id="menu-mute-btn" type="button">Audio: On</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Settings Modal (Graphics, Audio Mixer, Controls, Difficulty) -->
+<div class="modal-backdrop" id="settings-modal">
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h2 class="modal-title">SETTINGS</h2>
+      <button class="modal-close" id="close-settings-btn" type="button">CLOSE</button>
+    </div>
+    <div class="tabs-row">
+      <button class="tab-btn active" data-tab="graphics" type="button">Graphics</button>
+      <button class="tab-btn" data-tab="audio" type="button">Audio</button>
+      <button class="tab-btn" data-tab="controls" type="button">Controls</button>
+    </div>
+
+    <div class="tab-pane active" id="tab-graphics">
+      <div class="preset-row">
+        <button class="preset-btn" data-preset="low" type="button">LOW</button>
+        <button class="preset-btn" data-preset="medium" type="button">MEDIUM</button>
+        <button class="preset-btn" data-preset="high" type="button">HIGH</button>
+        <button class="preset-btn" data-preset="ultra" type="button">ULTRA 4K</button>
+      </div>
+      <div class="settings-grid">
+        <div class="setting-item">
+          <div class="setting-label"><span>Resolution Scale</span><span id="val-resScale">100%</span></div>
+          <input type="range" id="opt-resScale" min="0.5" max="1.0" step="0.05">
+        </div>
+        <div class="setting-item">
+          <div class="setting-label"><span>View Distance</span><span id="val-viewDist">2100m</span></div>
+          <input type="range" id="opt-viewDist" min="900" max="2800" step="100">
+        </div>
+        <div class="setting-item">
+          <div class="setting-label"><span>Shadow Map Quality</span><span id="val-shadowSize">1024</span></div>
+          <input type="range" id="opt-shadowSize" min="1024" max="4096" step="1024">
+        </div>
+        <div class="setting-item">
+          <div class="setting-label"><span>Reflection Quality</span><span id="val-reflScale">45%</span></div>
+          <input type="range" id="opt-reflScale" min="0.25" max="0.9" step="0.05">
+        </div>
+      </div>
+      <div style="margin-top: 14px;">
+        <div class="toggle-row"><span>Directional Shadows</span><input type="checkbox" id="opt-shadows"></div>
+        <div class="toggle-row"><span>Planar Water Reflections</span><input type="checkbox" id="opt-reflections"></div>
+        <div class="toggle-row"><span>Volumetric Clouds &amp; Dust Haze</span><input type="checkbox" id="opt-volumetrics"></div>
+        <div class="toggle-row"><span>Post-Processing (ACES Grade)</span><input type="checkbox" id="opt-post"></div>
+        <div class="toggle-row"><span>Selective HDR Bloom</span><input type="checkbox" id="opt-bloom"></div>
+        <div class="toggle-row"><span>Adaptive Quality Scaling</span><input type="checkbox" id="opt-adaptive"></div>
+      </div>
+      <div style="margin-top: 16px;">
+        <div class="setting-label" style="margin-bottom:8px;"><span>AI Opponent Difficulty</span><span id="val-diff">NORMAL</span></div>
+        <div class="preset-row" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 0;">
+          <button class="preset-btn diff-btn" data-diff="rookie" type="button">ROOKIE</button>
+          <button class="preset-btn diff-btn" data-diff="normal" type="button">NORMAL</button>
+          <button class="preset-btn diff-btn" data-diff="outlaw" type="button">OUTLAW</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane" id="tab-audio">
+      <div class="settings-grid">
+        <div class="setting-item">
+          <div class="setting-label"><span>Master Volume</span><span id="val-aMaster">85%</span></div>
+          <input type="range" id="opt-aMaster" min="0" max="1" step="0.05">
+        </div>
+        <div class="setting-item">
+          <div class="setting-label"><span>V8 Engine &amp; Blower</span><span id="val-aEngine">72%</span></div>
+          <input type="range" id="opt-aEngine" min="0" max="1" step="0.05">
+        </div>
+        <div class="setting-item">
+          <div class="setting-label"><span>Impacts &amp; Tire SFX</span><span id="val-aSfx">85%</span></div>
+          <input type="range" id="opt-aSfx" min="0" max="1" step="0.05">
+        </div>
+        <div class="setting-item">
+          <div class="setting-label"><span>Soundtrack / Theme</span><span id="val-aMusic">58%</span></div>
+          <input type="range" id="opt-aMusic" min="0" max="1" step="0.05">
+        </div>
+        <div class="setting-item">
+          <div class="setting-label"><span>Canyon Wind Ambience</span><span id="val-aAmb">50%</span></div>
+          <input type="range" id="opt-aAmb" min="0" max="1" step="0.05">
+        </div>
+      </div>
+      <div style="margin-top:16px;">
+        <button class="btn-ghost" id="settings-load-mp3-btn" type="button">Select Custom RDR2 MP3 Files...</button>
+      </div>
+    </div>
+
+    <div class="tab-pane" id="tab-controls">
+      <table class="controls-table">
+        <tr><td>W / A / S / D or Arrows</td><td>Accelerate, Brake/Reverse &amp; Steer</td></tr>
+        <tr><td>SPACE</td><td>Handbrake Drift</td></tr>
+        <tr><td>SHIFT</td><td>Nitro Boost</td></tr>
+        <tr><td>C</td><td>Cycle Camera (GTA V OTS / Far / First-Person)</td></tr>
+        <tr><td>R</td><td>Reset Vehicle to Track</td></tr>
+        <tr><td>M</td><td>Mute / Unmute All Audio</td></tr>
+        <tr><td>ESC / P</td><td>Pause &amp; Open Settings</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Online Room-Code Multiplayer Modal (Real Cross-PC WebRTC) -->
+<div class="modal-backdrop" id="mp-modal">
+  <div class="modal-panel" style="max-width:560px;">
+    <div class="modal-head">
+      <h2 class="modal-title">ONLINE FRIENDS</h2>
+      <button class="modal-close" id="close-mp-btn" type="button">CLOSE</button>
+    </div>
+    <p class="mp-desc">Play live on separate PCs using a direct 6-character room code. No split screen &mdash; full-screen racing for both players.</p>
+
+    <div class="mp-grid">
+      <div class="mp-card">
+        <div class="mp-card-title">Host a Room</div>
+        <button class="btn-primary mp-btn-sm" id="mp-host-btn" type="button">HOST ROOM</button>
+        <div class="mp-code-box" id="mp-code-display">------</div>
+        <button class="btn-ghost mp-copy-btn" id="mp-copy-btn" type="button" disabled>Copy Code</button>
+      </div>
+
+      <div class="mp-card">
+        <div class="mp-card-title">Join a Friend</div>
+        <input class="mp-input" id="mp-join-input" type="text" maxlength="8" placeholder="ENTER CODE" autocomplete="off" spellcheck="false">
+        <button class="btn-ghost mp-join-btn" id="mp-join-btn" type="button">JOIN ROOM</button>
+        <div class="mp-hint">Ask your friend for their 6-letter code.</div>
+      </div>
+    </div>
+
+    <div class="mp-status" id="mp-status">Ready. Host a room or enter a friend's code.</div>
+
+    <div class="mp-footer">
+      <button class="btn-ghost" id="mp-disconnect-btn" type="button" style="display:none;">Leave Room</button>
+      <button class="btn-primary mp-btn-sm" id="mp-start-btn" type="button" disabled>START ONLINE RACE</button>
+    </div>
+  </div>
+</div>
+
+<!-- End Race Modal -->
+<div class="modal-backdrop" id="end-overlay">
+  <div class="modal-panel" style="text-align:center; max-width:520px;">
+    <h2 class="modal-title" id="end-title" style="font-size:38px;">VICTORY</h2>
+    <div style="font-size:12px; letter-spacing:0.22em; color:var(--text-muted); text-transform:uppercase; margin-top:6px;" id="end-sub">You conquered Grand Senora Canyon</div>
+    <div class="end-stats-row">
+      <div class="end-stat"><b id="stat-pos">1/6</b><span>Finish</span></div>
+      <div class="end-stat"><b id="stat-wrecks">0</b><span>Wrecks</span></div>
+      <div class="end-stat"><b id="stat-time">0:00</b><span>Time</span></div>
+    </div>
+    <div style="display:flex; gap:10px; justify-content:center;">
+      <button class="btn-primary" id="restart-btn" type="button">RACE AGAIN</button>
+      <button class="btn-ghost" id="end-menu-btn" type="button">Main Menu</button>
+    </div>
+  </div>
+</div>
+
+<!-- Directional Damage Indicator SVG -->
+<svg id="damage-ring" viewBox="0 0 200 200">
+  <path d="M 48 34 A 84 84 0 0 1 152 34" fill="none" stroke="rgba(235,52,24,0.88)" stroke-width="8" stroke-linecap="round"/>
+</svg>
+
+<!-- Online Room Badge -->
+<div id="mp-room-badge" style="display:none;">ROOM: ------ &bull; LIVE</div>
+
+<!-- In-Game AAA HUD -->
+<div id="hud">
+  <div class="hud-panel" id="hud-top-left">
+    <div class="hud-kv">
+      <div class="hud-k">Lap</div>
+      <div class="hud-v" id="lap-val">1/3</div>
+    </div>
+    <div class="hud-sep"></div>
+    <div class="hud-kv">
+      <div class="hud-k">Time</div>
+      <div class="hud-v" id="hud-timer">00:00.0</div>
+    </div>
+    <div class="hud-sep"></div>
+    <div class="hud-kv">
+      <div class="hud-k">Rivals</div>
+      <div class="hud-v" id="hud-rivals-count">5/5</div>
+    </div>
+    <div class="hud-sep"></div>
+    <div class="hud-kv">
+      <div class="hud-k">FPS</div>
+      <div class="hud-v" id="hud-fps" style="font-size:20px;color:#8ee8a4;">60</div>
+    </div>
+  </div>
+
+  <div id="hud-top-right">
+    <div class="hud-btn-col">
+      <button class="hud-chip-btn" id="hud-settings-btn" type="button">Settings</button>
+      <button class="hud-chip-btn" id="hud-cam-btn" type="button">Cam</button>
+      <button class="hud-chip-btn" id="hud-mute-btn" type="button">SFX On</button>
+    </div>
+    <div class="hud-panel" id="hud-pos-box">
+      <div class="hud-k">Pos</div>
+      <div id="hud-pos">1<span>/6</span></div>
+    </div>
+  </div>
+
+  <div class="hud-panel" id="rival-feed"></div>
+  <div class="hud-panel" id="minimap-box"><canvas id="minimap" width="140" height="140"></canvas></div>
+  <div id="event-banner"></div>
+  <div id="hud-controls-hint">WASD Drive &bull; SPACE Drift &bull; SHIFT Nitro &bull; C Camera &bull; R Reset &bull; ESC Settings</div>
+
+  <div id="hud-telemetry">
+    <div class="hud-panel" id="bars-box">
+      <div class="bar-row" id="fuel-row">
+        <div class="bar-head"><span>Fuel</span><span id="fuel-pct">100%</span></div>
+        <div class="bar-track"><div class="bar-fill" id="fuel-fill"></div></div>
+      </div>
+      <div class="bar-row" id="hp-row">
+        <div class="bar-head"><span>Armor</span><span id="hp-pct">100%</span></div>
+        <div class="bar-track"><div class="bar-fill" id="hp-fill"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-head"><span>Nitro</span><span id="nitro-pct">65%</span></div>
+        <div class="bar-track"><div class="bar-fill" id="nitro-fill"></div></div>
+      </div>
+    </div>
+
+    <div class="hud-panel" id="speedo-box">
+      <svg id="speedo-svg" viewBox="0 0 140 140">
+        <path d="M 24 106 A 56 56 0 1 1 116 106" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="6" stroke-linecap="round"/>
+        <path id="speedo-arc" d="M 24 106 A 56 56 0 1 1 116 106" fill="none" stroke="#f09538" stroke-width="6" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260"/>
+        <g id="speedo-ticks" stroke="rgba(255,236,208,0.45)" stroke-width="1.6"></g>
+        <g id="speedo-needle" transform="rotate(-130 70 70)">
+          <polygon points="68,74 70,19 72,74" fill="#ff5422"/>
+          <circle cx="70" cy="70" r="5" fill="#d8cbb8"/>
+        </g>
+      </svg>
+      <div id="gear-badge">G1</div>
+      <div id="speedo-num">0</div>
+      <div id="speedo-unit">MPH</div>
+      <div id="surface-badge">HARDPACK</div>
+    </div>
+  </div>
+</div>
+
+<!-- Touch Controls -->
+<div id="touch-controls">
+  <div class="touch-group">
+    <div class="t-btn" data-key="left">LEFT</div>
+    <div class="t-btn" data-key="right">RIGHT</div>
+  </div>
+  <div class="touch-group">
+    <div class="t-btn" data-key="brake">BRK</div>
+    <div class="t-btn" data-key="drift">DRIFT</div>
+    <div class="t-btn nitro-t" data-key="nitro">NITRO</div>
+    <div class="t-btn" data-key="gas">GAS</div>
+  </div>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
