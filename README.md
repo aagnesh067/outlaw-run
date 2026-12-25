@@ -7,7 +7,7 @@
 # **OUTLAW RUN**
 ### *High Desert Edition — Grand Senora Canyon*
 
-[![Play Live](https://img.shields.io/badge/PLAY%20LIVE-OUTLAW%20RUN-cf2618?style=for-the-badge&logo=githubpages&logoColor=white)](https://aagnesh067.github.io/wasteland-run/)
+[![Play Live](https://img.shields.io/badge/PLAY%20LIVE-OUTLAW%20RUN-cf2618?style=for-the-badge&logo=githubpages&logoColor=white)](https://aagnesh067.github.io/outlaw-run/)
 [![Three.js](https://img.shields.io/badge/Three.js-0.172.0-049EF4?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Online Multiplayer](https://img.shields.io/badge/Multiplayer-WebRTC%20Room%20Code-46d87e?style=for-the-badge)](https://peerjs.com/)
@@ -55,6 +55,17 @@ Select any of the **4 playable drivers** directly on the main menu before hittin
 - **3D Model Highlights:** Smooth rounded Roblox head, curved upturned dark-brown leather cowboy hat with pinched crown & rope hatband, light-blue vertical striped western shirt, suspenders, knotted black neckerchief & satchel strap.
 - **First-Person Gear:** Rolled light-blue striped shirt sleeves & bare hands.
 
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/arthur-model.png" alt="Arthur Morgan 3D Model" width="100%" /><br /><sub><b>3D Model</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/arthur-car.png" alt="Arthur Morgan Car" width="100%" /><br /><sub><b>Car View</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/arthur-boost.png" alt="Arthur Morgan Nitro Boost Cam" width="100%" /><br /><sub><b>Nitro Boost Cam</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/arthur-fp.png" alt="Arthur Morgan First-Person POV" width="100%" /><br /><sub><b>First-Person Cockpit</b></sub></td>
+  </tr>
+</table>
+</div>
+
 **Character Bio:**  
 A seasoned, battle-hardened enforcer of the **Van der Linde gang**, raised on the frontier since boyhood by Dutch van der Linde. Beneath his sharp sarcasm, rugged stubble, and black leather duster lies a fiercely loyal gunslinger torn between a dying code of outlaw honor and his own conscience. Cool under pressure and relentless behind the wheel, Arthur never backs down from a fight—whether it's on horseback in Valentine or flat-out through Grand Senora Canyon.
 
@@ -76,6 +87,17 @@ Set in **1899** as the Wild West draws to a close, a botched ferry robbery in **
 - **Stats:** Top Speed `82` • Handling `1.04` • Armor `1.85×`
 - **3D Model Highlights:** Comic-inked brushed-steel mask, riveted armored gauntlets, emerald draped tunic + buckled leather belt, twin hammered gold clasp medallions + chain, sculpted green hood & fluttering pleated royal cape.
 - **First-Person Gear:** Emerald Latverian sleeves, gold cuff rings & brushed-titanium gauntlets.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/doom-model.png" alt="Doctor Doom 3D Model" width="100%" /><br /><sub><b>3D Model</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/doom-car.png" alt="Doctor Doom Car" width="100%" /><br /><sub><b>Car View</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/doom-boost.png" alt="Doctor Doom Nitro Boost Cam" width="100%" /><br /><sub><b>Nitro Boost Cam</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/doom-fp.png" alt="Doctor Doom First-Person POV" width="100%" /><br /><sub><b>First-Person Cockpit</b></sub></td>
+  </tr>
+</table>
+</div>
 
 **Character Bio:**  
 Supreme monarch of **Latveria**, supreme intellect, and master of both bleeding-edge science and forbidden dark sorcery. Clad in forged gunmetal plate beneath an emerald hooded cloak pinned by twin iron clasp medallions and chain, **Victor von Doom** accepts no equal and bows to no law. Inside the cockpit he is an unstoppable armored ram—heaviest chassis on the grid (`2250 kg`), boss-tier durability, and cold, calculated aggression.
@@ -99,6 +121,17 @@ As the fragile fabric of the multiverse fractures under converging threats and c
 - **3D Model Highlights:** Fair freckled face with hazel eyes, choppy blonde bob hair, bright orange turtleneck, white sleeveless zippered vest with subtle Silent Hill smudges & circular chrome chest flashlight.
 - **First-Person Gear:** Bare forearms, orange-trimmed cuff & light racing gloves.
 
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/heather-model.png" alt="Heather Mason 3D Model" width="100%" /><br /><sub><b>3D Model</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/heather-car.png" alt="Heather Mason Car" width="100%" /><br /><sub><b>Car View</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/heather-boost.png" alt="Heather Mason Nitro Boost Cam" width="100%" /><br /><sub><b>Nitro Boost Cam</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/heather-fp.png" alt="Heather Mason First-Person POV" width="100%" /><br /><sub><b>First-Person Cockpit</b></sub></td>
+  </tr>
+</table>
+</div>
+
 **Character Bio:**  
 An ordinary seventeen-year-old with sharp wit, stubborn courage, and a refusal to play the victim—even when nightmares turn real. Wearing her unmistakable white sleeveless vest, bright orange turtleneck, short messy blonde bob, and pocket flashlight clipped to her chest, Heather trades hesitation for razor-sharp reflexes and fearless cornering speed.
 
@@ -120,6 +153,17 @@ Seventeen years after the terrifying events of the original *Silent Hill*, **Hea
 - **Stats:** Top Speed `81` • Handling `1.06` • Armor `1.60×`
 - **3D Model Highlights:** Smooth rounded Roblox head, cocky half-smile smirk, swooping ash-brown curtain bangs, dark-brown bomber jacket with cream shearling collar & gold zipper trim, navy inner tee & bare hands.
 - **First-Person Gear:** Dark-brown leather bomber sleeves, tan shearling fur cuffs & bare hands.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/leon-model.png" alt="Leon Kennedy 3D Model" width="100%" /><br /><sub><b>3D Model</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/leon-car.png" alt="Leon Kennedy Car" width="100%" /><br /><sub><b>Car View</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/leon-boost.png" alt="Leon Kennedy Nitro Boost Cam" width="100%" /><br /><sub><b>Nitro Boost Cam</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/screenshots/drivers/leon-fp.png" alt="Leon Kennedy First-Person POV" width="100%" /><br /><sub><b>First-Person Cockpit</b></sub></td>
+  </tr>
+</table>
+</div>
 
 **Character Bio:**  
 Once a rookie cop who survived his very first night on the job in Raccoon City, **Leon S. Kennedy** is now an elite U.S. government special agent hardened by relentless tactical training. Clad in his iconic shearling-lined brown leather bomber jacket, dark tactical tee, and fingerless gloves, Leon drives with surgical precision—cool under fire, lethal in high-speed drifts, and impossible to shake off your tail.
@@ -252,12 +296,12 @@ All audio works instantly out of the box via the built-in **Web Audio API** proc
 </div>
 
 ### Play Online
-Open **[https://aagnesh067.github.io/wasteland-run/](https://aagnesh067.github.io/wasteland-run/)** in any modern desktop or mobile browser.
+Open **[https://aagnesh067.github.io/outlaw-run/](https://aagnesh067.github.io/outlaw-run/)** in any modern desktop or mobile browser.
 
 ### Run Locally (Vite)
 ```powershell
-git clone https://github.com/aagnesh067/wasteland-run.git
-cd wasteland-run
+git clone https://github.com/aagnesh067/outlaw-run.git
+cd outlaw-run
 npm install
 npm run build
 Start-Process "http://127.0.0.1:4173"
@@ -283,7 +327,7 @@ npx vite preview --port 4173 --strictPort --host 127.0.0.1
 ### Repository Structure
 
 ```text
-wasteland-run/
+outlaw-run/
 ├── index.html                        # Entry shell, HUD, menu & Online Friends modal
 ├── package.json                      # Vite, Three.js, PeerJS
 ├── vite.config.js                    # Relative base path for GitHub Pages
