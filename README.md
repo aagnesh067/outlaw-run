@@ -1,10 +1,13 @@
 <div align="center">
 
-<img src="./assets/banner-hero.png" alt="WASTELAND RUN — Grand Senora Desert Canyon Death-Race" width="100%" />
+<img src="./assets/banner-hero.png" alt="OUTLAW RUN — Grand Senora Desert Canyon Death-Race" width="100%" />
 
 <br />
 
-[![Play Live](https://img.shields.io/badge/PLAY%20LIVE-WASTELAND%20RUN-cf2618?style=for-the-badge&logo=githubpages&logoColor=white)](https://aagnesh067.github.io/wasteland-run/)
+# **OUTLAW RUN**
+### *High Desert Edition — Grand Senora Canyon*
+
+[![Play Live](https://img.shields.io/badge/PLAY%20LIVE-OUTLAW%20RUN-cf2618?style=for-the-badge&logo=githubpages&logoColor=white)](https://aagnesh067.github.io/wasteland-run/)
 [![Three.js](https://img.shields.io/badge/Three.js-0.172.0-049EF4?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Online Multiplayer](https://img.shields.io/badge/Multiplayer-WebRTC%20Room%20Code-46d87e?style=for-the-badge)](https://peerjs.com/)
@@ -25,20 +28,32 @@ Real 3D Draco-compressed `ferrari.glb` supercars, 4 playable iconic crossover dr
 
 ---
 
-## Playable Drivers — Bios & Origin Plots
+## In-Game 3D Driver Models Lineup
 
-Select any of the **4 playable drivers** directly on the main menu before hitting **`ENTER GAME`**. All four line up together on the starting grid (alongside **Iron Jaw** and **Viper**), and **First-Person Cockpit POV** dynamically matches your selected character's sleeves, cuffs, and gloves gripping the animated Ferrari steering wheel.
+<div align="center">
+  <img src="./assets/screenshots/all-4-drivers.png" alt="All 4 Playable In-Game 3D Driver Models" width="100%" /><br />
+  <sub><b>Left → Right:</b> Arthur Morgan (RDR2) &bull; Doctor Doom (Avengers: Doomsday) &bull; Heather Mason (Silent Hill 3) &bull; Leon S. Kennedy (RE4 Remake)</sub>
+</div>
+
+---
+
+## Playable Drivers — Bios, Quotes & Origin Plots
+
+Select any of the **4 playable drivers** directly on the main menu before hitting **`ENTER GAME`**. Each character triggers their own **custom in-game race-start banner quote** and matching **First-Person sleeves, cuffs & gloves** gripping the animated Ferrari steering wheel!
 
 ---
 
 ### 1. Arthur Morgan — *Red Dead Redemption 2* *(Default Player)*
 
-<img src="./assets/drivers/arthur-morgan.jpg" alt="Arthur Morgan — Red Dead Redemption 2" width="320" align="right" />
+<img src="./assets/drivers/arthur-morgan.jpg" alt="Arthur Morgan — Red Dead Redemption 2" width="300" align="right" />
+
+> **In-Game Start Quote:** *"Ah, I broke the goddamn wheel!"*
 
 - **Vehicle:** Obsidian Black-Leather Ferrari 458 Spider (`#222428`)
 - **Role:** Default Player & Outlaw V8
 - **Stats:** Top Speed `84` • Handling `1.06` • Armor `1.25×`
-- **First-Person Gear:** Weathered black leather sleeves & dark-brown outlaw gloves
+- **3D Model Highlights:** Smooth rounded Roblox head, curved upturned dark-brown leather cowboy hat with pinched crown & rope hatband, light-blue vertical striped western shirt, suspenders, knotted black neckerchief & satchel strap.
+- **First-Person Gear:** Rolled light-blue striped shirt sleeves & bare hands.
 
 **Character Bio:**  
 A seasoned, battle-hardened enforcer of the **Van der Linde gang**, raised on the frontier since boyhood by Dutch van der Linde. Beneath his sharp sarcasm, rugged stubble, and black leather duster lies a fiercely loyal gunslinger torn between a dying code of outlaw honor and his own conscience. Cool under pressure and relentless behind the wheel, Arthur never backs down from a fight—whether it's on horseback in Valentine or flat-out through Grand Senora Canyon.
@@ -52,12 +67,15 @@ Set in **1899** as the Wild West draws to a close, a botched ferry robbery in **
 
 ### 2. Doctor Doom (Victor von Doom) — *Avengers: Doomsday*
 
-<img src="./assets/drivers/dr-doom.jpg" alt="Doctor Doom — Avengers: Doomsday" width="360" align="right" />
+<img src="./assets/drivers/dr-doom.jpg" alt="Doctor Doom — Avengers: Doomsday" width="280" align="right" />
+
+> **In-Game Start Quote:** *"All hail Doctor Doom!"*
 
 - **Vehicle:** Latverian Forest Emerald Ferrari 458 Spider (`#164a2a`)
 - **Role:** Playable Driver / Boss-Tier Enforcer (`Aggro 0.85`)
 - **Stats:** Top Speed `82` • Handling `1.04` • Armor `1.85×`
-- **First-Person Gear:** Emerald Latverian sleeves, gold cuff rings & brushed-titanium gauntlets
+- **3D Model Highlights:** Comic-inked brushed-steel mask, riveted armored gauntlets, emerald draped tunic + buckled leather belt, twin hammered gold clasp medallions + chain, sculpted green hood & fluttering pleated royal cape.
+- **First-Person Gear:** Emerald Latverian sleeves, gold cuff rings & brushed-titanium gauntlets.
 
 **Character Bio:**  
 Supreme monarch of **Latveria**, supreme intellect, and master of both bleeding-edge science and forbidden dark sorcery. Clad in forged gunmetal plate beneath an emerald hooded cloak pinned by twin iron clasp medallions and chain, **Victor von Doom** accepts no equal and bows to no law. Inside the cockpit he is an unstoppable armored ram—heaviest chassis on the grid (`2250 kg`), boss-tier durability, and cold, calculated aggression.
@@ -71,12 +89,15 @@ As the fragile fabric of the multiverse fractures under converging threats and c
 
 ### 3. Heather Mason — *Silent Hill 3*
 
-<img src="./assets/drivers/heather-mason.jpg" alt="Heather Mason — Silent Hill 3" width="320" align="right" />
+<img src="./assets/drivers/heather-mason.jpg" alt="Heather Mason — Silent Hill 3" width="300" align="right" />
+
+> **In-Game Start Quote:** *"It wasn't much of a god if it could be killed."*
 
 - **Vehicle:** Cream-White Pearl Ferrari 458 Spider (`#e2dcd0`, amber accents)
 - **Role:** Playable Driver / Speedster (`Aggro 0.45`)
 - **Stats:** Top Speed `82` • Handling `1.12` *(highest agility!)* • Armor `1.50×`
-- **First-Person Gear:** Bare forearms, orange-trimmed cuff & light racing gloves
+- **3D Model Highlights:** Fair freckled face with hazel eyes, choppy blonde bob hair, bright orange turtleneck, white sleeveless zippered vest with subtle Silent Hill smudges & circular chrome chest flashlight.
+- **First-Person Gear:** Bare forearms, orange-trimmed cuff & light racing gloves.
 
 **Character Bio:**  
 An ordinary seventeen-year-old with sharp wit, stubborn courage, and a refusal to play the victim—even when nightmares turn real. Wearing her unmistakable white sleeveless vest, bright orange turtleneck, short messy blonde bob, and pocket flashlight clipped to her chest, Heather trades hesitation for razor-sharp reflexes and fearless cornering speed.
@@ -90,12 +111,15 @@ Seventeen years after the terrifying events of the original *Silent Hill*, **Hea
 
 ### 4. Leon S. Kennedy — *Resident Evil 4 Remake*
 
-<img src="./assets/drivers/leon-kennedy.jpg" alt="Leon S. Kennedy — Resident Evil 4 Remake" width="280" align="right" />
+<img src="./assets/drivers/leon-kennedy.jpg" alt="Leon S. Kennedy — Resident Evil 4 Remake" width="260" align="right" />
+
+> **In-Game Start Quote:** *"Where's everyone going? Bingo?"*
 
 - **Vehicle:** Espresso Distressed-Leather Ferrari 458 Spider (`#422a1b`, tan accents)
 - **Role:** Playable Driver / Drifter (`Aggro 0.65`)
 - **Stats:** Top Speed `81` • Handling `1.06` • Armor `1.60×`
-- **First-Person Gear:** Dark-brown leather bomber sleeves, tan shearling fur cuffs & black fingerless tactical gloves
+- **3D Model Highlights:** Smooth rounded Roblox head, cocky half-smile smirk, swooping ash-brown curtain bangs, dark-brown bomber jacket with cream shearling collar & gold zipper trim, navy inner tee & bare hands.
+- **First-Person Gear:** Dark-brown leather bomber sleeves, tan shearling fur cuffs & bare hands.
 
 **Character Bio:**  
 Once a rookie cop who survived his very first night on the job in Raccoon City, **Leon S. Kennedy** is now an elite U.S. government special agent hardened by relentless tactical training. Clad in his iconic shearling-lined brown leather bomber jacket, dark tactical tee, and fingerless gloves, Leon drives with surgical precision—cool under fire, lethal in high-speed drifts, and impossible to shake off your tail.
@@ -239,6 +263,22 @@ npm run build
 Start-Process "http://127.0.0.1:4173"
 npx vite preview --port 4173 --strictPort --host 127.0.0.1
 ```
+
+### Track Sectors — Grand Senora 4.5 km Circuit
+
+| Sector | Landmark | Tactical Tip |
+| :---: | :--- | :--- |
+| **1** | **Lakeside Gantry Straight** | Hit the opening cyan/gold Boost Pad cleanly & watch rival side-swipes |
+| **2** | **East Canyon S-Switchbacks** | Tap `Space` to drift the apexes while avoiding curve tire stacks & rock piles |
+| **3** | **Broken Chasm Jump** | Hold **Nitro (`Shift`)** onto the steel ramp (`u = 0.435 → 0.464`) to clear the abyss |
+| **4** | **South Alkali Salt Flats & Outlaw Town** | High-speed overtaking corridor flanked by water towers & gas outposts |
+| **5** | **North Gorge & Final Sweeper** | Dodge flaming oil barrels & rockslides down to the checkered gantry |
+
+### FAQ & Troubleshooting
+
+- **Browser shows black screen or old version after updating?** Press **`Ctrl + Shift + R`** (hard refresh) or clear site data for `127.0.0.1:4173`.
+- **Online Friends says `Connection error: network`?** PeerJS uses its free public WebRTC signaling server (`0.peerjs.com`) — both PCs need an active internet connection.
+- **Low FPS on laptop / integrated GPU?** Press **`ESC`** → switch preset to **Medium** (uses single-pass native `ACESFilmicToneMapping` with zero bloom stalls) and keep **Adaptive Quality** enabled.
 
 ### Repository Structure
 

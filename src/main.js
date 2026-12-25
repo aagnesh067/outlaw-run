@@ -278,7 +278,7 @@ async function bootstrap() {
   function checkWinConditions() {
     if (gameState !== 'racing' || !player || !player.alive) return;
     if (cars.filter(c => !c.isPlayer && c.alive).length === 0) {
-      finishRace('WASTELAND KING', 'ALL 5 RIVAL VEHICLES WRECKED!');
+      finishRace('OUTLAW KING', 'ALL 5 RIVAL VEHICLES WRECKED!');
       return;
     }
     if (player.lap >= 3) {
@@ -310,14 +310,14 @@ async function bootstrap() {
     hud.setVisible(true);
     const onlineActive = isOnline && mp.connected;
     const banners = {
-      arthur: 'ARTHUR MORGAN — OUTLAWS FOR LIFE!',
-      doom: 'ALL HAIL DOCTOR DOOM!',
-      heather: 'HEATHER MASON — SILENT HILL RUN!',
-      leon: 'LEON KENNEDY — LOCK & LOAD!'
+      arthur: '"AH, I BROKE THE GODDAMN WHEEL!"',
+      doom: '"ALL HAIL DOCTOR DOOM!"',
+      heather: '"IT WASN\'T MUCH OF A GOD IF IT COULD BE KILLED."',
+      leon: '"WHERE\'S EVERYONE GOING? BINGO?"'
     };
     hud.showBanner(
       onlineActive ? `ONLINE RACE — ROOM ${mp.roomCode}` : (banners[selectedDriver] || 'GO!'),
-      2.2
+      2.6
     );
   }
 

@@ -812,14 +812,14 @@ export function createEnvironmentSystem(scene, textures, timeUniform, sunDir, fo
       const diagB = diag.clone(); diagB.position.z = -0.45; diagB.rotation.z = -0.55; gantry.add(diagB);
     }
 
-    // Overhead "WASTELAND RUN" metallic painted start sign
+    // Overhead "OUTLAW RUN" metallic painted start sign
     const sC = document.createElement('canvas'); sC.width = 512; sC.height = 96;
     const sg = sC.getContext('2d');
     sg.fillStyle = '#1b120d'; sg.fillRect(0, 0, 512, 96);
     sg.strokeStyle = '#c97828'; sg.lineWidth = 6; sg.strokeRect(4, 4, 504, 88);
     sg.fillStyle = '#f2dec0'; sg.font = 'bold 46px Impact, sans-serif';
     sg.textAlign = 'center'; sg.textBaseline = 'middle';
-    sg.fillText('WASTELAND RUN', 256, 50);
+    sg.fillText('OUTLAW RUN', 256, 50);
     const signTex = new THREE.CanvasTexture(sC); signTex.colorSpace = THREE.SRGBColorSpace;
     const signMesh = new THREE.Mesh(
       new THREE.PlaneGeometry(12.5, 2.2),
