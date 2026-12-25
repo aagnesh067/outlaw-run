@@ -8,46 +8,111 @@
 [![Three.js](https://img.shields.io/badge/Three.js-0.172.0-049EF4?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Online Multiplayer](https://img.shields.io/badge/Multiplayer-WebRTC%20Room%20Code-46d87e?style=for-the-badge)](https://peerjs.com/)
+[![WebGL2](https://img.shields.io/badge/WebGL2-ACES%20Filmic-ff8a24?style=for-the-badge)](https://get.webgl.org/)
 
 **A high-FPS, Red Dead Redemption 2 × GTA V-inspired 3D desert canyon racing & vehicular combat game running straight in your browser.**  
-Real 3D Draco-compressed `ferrari.glb` supercars, 4 playable iconic character drivers, solid 2-circle bumper collision physics, cross-PC online room-code multiplayer, animated First-Person cockpit steering & hands, planar water reflections, volumetric clouds & dust haze, and scalable Low → Ultra (4K) graphics.
+Real 3D Draco-compressed `ferrari.glb` supercars, 4 playable iconic crossover drivers with matching First-Person hands/sleeves, solid 2-circle bumper collision physics, cross-PC online room-code multiplayer, planar water reflections, volumetric clouds & dust haze, and scalable Low → Ultra (4K) graphics.
 
 </div>
 
 ---
 
-## Playable Drivers & Crossover Roster
+## The Premise — Grand Senora Canyon
 
-Pick any of the **4 playable drivers** directly on the start screen — all 4 race together in a 6-car pack alongside **Iron Jaw** and **Viper**, each with matching **First-Person gloves & sleeves**:
+> **Three laps. Six ruthless drivers. Zero rules.**
+>
+> Deep inside the sun-scorched **Grand Senora Desert**, a fractured highway loops around a shimmering canyon lake beneath stratified Monument Valley mesas, collapsing stone arches, burning oil barrels, and a shattered steel bridge spanning a sheer canyon abyss. Four legends pulled from across gaming and cinema—alongside two brutal wasteland regulars—line up behind the tattered checkered gantry for the ultimate survival race. Cross the finish line first after **3 laps**, *or* wreck every rival standing in your way.
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="./assets/drivers/arthur-morgan.jpg" alt="Arthur Morgan — Red Dead Redemption 2" width="180" /><br />
-      <b>ARTHUR MORGAN</b><br />
-      <sub>Red Dead Redemption 2</sub><br />
-      <sub><i>Default Driver</i> • Obsidian Leather Ferrari</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="./assets/drivers/dr-doom.jpg" alt="Doctor Doom — Avengers: Doomsday" width="180" /><br />
-      <b>DR. DOOM</b><br />
-      <sub>Avengers: Doomsday</sub><br />
-      <sub>Emerald Ferrari • Armored Gauntlets & Cape</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="./assets/drivers/heather-mason.jpg" alt="Heather Mason — Silent Hill 3" width="180" /><br />
-      <b>HEATHER MASON</b><br />
-      <sub>Silent Hill 3</sub><br />
-      <sub>Cream-White Ferrari • Vest & Flashlight</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="./assets/drivers/leon-kennedy.jpg" alt="Leon S. Kennedy — Resident Evil 4 Remake" width="180" /><br />
-      <b>LEON KENNEDY</b><br />
-      <sub>Resident Evil 4 Remake</sub><br />
-      <sub>Espresso Ferrari • Shearling Bomber</sub>
-    </td>
-  </tr>
-</table>
+---
+
+## Playable Drivers — Bios & Origin Plots
+
+Select any of the **4 playable drivers** directly on the main menu before hitting **`ENTER GAME`**. All four line up together on the starting grid (alongside **Iron Jaw** and **Viper**), and **First-Person Cockpit POV** dynamically matches your selected character's sleeves, cuffs, and gloves gripping the animated Ferrari steering wheel.
+
+---
+
+### 1. Arthur Morgan — *Red Dead Redemption 2* *(Default Player)*
+
+<img src="./assets/drivers/arthur-morgan.jpg" alt="Arthur Morgan — Red Dead Redemption 2" width="320" align="right" />
+
+- **Vehicle:** Obsidian Black-Leather Ferrari 458 Spider (`#222428`)
+- **Role:** Default Player & Outlaw V8
+- **Stats:** Top Speed `84` • Handling `1.06` • Armor `1.25×`
+- **First-Person Gear:** Weathered black leather sleeves & dark-brown outlaw gloves
+
+**Character Bio:**  
+A seasoned, battle-hardened enforcer of the **Van der Linde gang**, raised on the frontier since boyhood by Dutch van der Linde. Beneath his sharp sarcasm, rugged stubble, and black leather duster lies a fiercely loyal gunslinger torn between a dying code of outlaw honor and his own conscience. Cool under pressure and relentless behind the wheel, Arthur never backs down from a fight—whether it's on horseback in Valentine or flat-out through Grand Senora Canyon.
+
+**Origin Game Plot (*Red Dead Redemption 2*):**  
+Set in **1899** as the Wild West draws to a close, a botched ferry robbery in **Blackwater** forces the Van der Linde gang into a desperate flight across the American heartland. Pursued relentlessly by Pinkerton detectives, rival gangs, and the creeping march of industrial civilization, Arthur watches Dutch's idealism unravel into paranoia and greed. Facing betrayal, loss, and his own mortality, Arthur must fight to protect the people he cares about and decide what kind of man he wants to be before time runs out.
+
+<br clear="right" />
+
+---
+
+### 2. Doctor Doom (Victor von Doom) — *Avengers: Doomsday*
+
+<img src="./assets/drivers/dr-doom.jpg" alt="Doctor Doom — Avengers: Doomsday" width="360" align="right" />
+
+- **Vehicle:** Latverian Forest Emerald Ferrari 458 Spider (`#164a2a`)
+- **Role:** Playable Driver / Boss-Tier Enforcer (`Aggro 0.85`)
+- **Stats:** Top Speed `82` • Handling `1.04` • Armor `1.85×`
+- **First-Person Gear:** Emerald Latverian sleeves, gold cuff rings & brushed-titanium gauntlets
+
+**Character Bio:**  
+Supreme monarch of **Latveria**, supreme intellect, and master of both bleeding-edge science and forbidden dark sorcery. Clad in forged gunmetal plate beneath an emerald hooded cloak pinned by twin iron clasp medallions and chain, **Victor von Doom** accepts no equal and bows to no law. Inside the cockpit he is an unstoppable armored ram—heaviest chassis on the grid (`2250 kg`), boss-tier durability, and cold, calculated aggression.
+
+**Origin Story Plot (*Avengers: Doomsday*):**  
+As the fragile fabric of the multiverse fractures under converging threats and collapsing realities, **Doctor Doom** steps out of the shadows not as a mere conqueror, but as a ruthless sovereign convinced only *his* iron will can preserve order from total annihilation. Wielding unmatched intellect, arcane mastery, and devastating armor, Doom forces Earth's mightiest heroes into an existential reckoning where survival, power, and sacrifice collide across universes.
+
+<br clear="right" />
+
+---
+
+### 3. Heather Mason — *Silent Hill 3*
+
+<img src="./assets/drivers/heather-mason.jpg" alt="Heather Mason — Silent Hill 3" width="320" align="right" />
+
+- **Vehicle:** Cream-White Pearl Ferrari 458 Spider (`#e2dcd0`, amber accents)
+- **Role:** Playable Driver / Speedster (`Aggro 0.45`)
+- **Stats:** Top Speed `82` • Handling `1.12` *(highest agility!)* • Armor `1.50×`
+- **First-Person Gear:** Bare forearms, orange-trimmed cuff & light racing gloves
+
+**Character Bio:**  
+An ordinary seventeen-year-old with sharp wit, stubborn courage, and a refusal to play the victim—even when nightmares turn real. Wearing her unmistakable white sleeveless vest, bright orange turtleneck, short messy blonde bob, and pocket flashlight clipped to her chest, Heather trades hesitation for razor-sharp reflexes and fearless cornering speed.
+
+**Origin Game Plot (*Silent Hill 3*):**  
+Seventeen years after the terrifying events of the original *Silent Hill*, **Heather Mason**'s ordinary afternoon at a local shopping mall spirals into a living nightmare when the world rusts over into blood-soaked monsters and shifting **Otherworld** hallways. Guided home only to suffer a devastating personal loss, she discovers she is the reincarnation of **Alessa Gillespie**, hunted by the cultist **Claudia Wolf** to birth a twisted "god." To avenge her father and reclaim her identity, Heather fights straight through the fog and darkness of Silent Hill itself.
+
+<br clear="right" />
+
+---
+
+### 4. Leon S. Kennedy — *Resident Evil 4 Remake*
+
+<img src="./assets/drivers/leon-kennedy.jpg" alt="Leon S. Kennedy — Resident Evil 4 Remake" width="280" align="right" />
+
+- **Vehicle:** Espresso Distressed-Leather Ferrari 458 Spider (`#422a1b`, tan accents)
+- **Role:** Playable Driver / Drifter (`Aggro 0.65`)
+- **Stats:** Top Speed `81` • Handling `1.06` • Armor `1.60×`
+- **First-Person Gear:** Dark-brown leather bomber sleeves, tan shearling fur cuffs & black fingerless tactical gloves
+
+**Character Bio:**  
+Once a rookie cop who survived his very first night on the job in Raccoon City, **Leon S. Kennedy** is now an elite U.S. government special agent hardened by relentless tactical training. Clad in his iconic shearling-lined brown leather bomber jacket, dark tactical tee, and fingerless gloves, Leon drives with surgical precision—cool under fire, lethal in high-speed drifts, and impossible to shake off your tail.
+
+**Origin Game Plot (*Resident Evil 4 Remake*):**  
+Six years after the biological catastrophe in **Raccoon City**, **Leon** is dispatched on a solo mission to a remote, fog-shrouded village in rural Europe to rescue **Ashley Graham**, the kidnapped daughter of the U.S. President. What begins as a search-and-rescue operation explodes into a fight for survival against the parasitic **Las Plagas** cult, **Los Iluminados**, and ruthless mercenaries lurking behind every castle wall and shadowed forest trail.
+
+<br clear="right" />
+
+---
+
+### Wasteland Pack Regulars (AI Rivals)
+
+| Driver | Vehicle Color | Class | Top Speed | Armor | Personality |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **IRON JAW** | Olive Rust | Heavy Blocker (`2050 kg`) | `75` | `1.75×` | Cuts off racing lines & shields the pack |
+| **VIPER** | Gold Rally | Opportunist (`1500 kg`) | `82` | `1.52×` | Hunts boost pads & exploits clean gaps |
 
 ---
 
@@ -57,27 +122,27 @@ Pick any of the **4 playable drivers** directly on the start screen — all 4 ra
   <tr>
     <td align="center" width="50%">
       <img src="./assets/screenshots/menu-arthur.png" alt="Main Menu — Arthur Morgan" width="100%" /><br />
-      <sub>Main Menu — Arthur Morgan & Driver Picker</sub>
+      <sub><b>Main Menu</b> — Arthur Morgan & 4-Driver Picker</sub>
     </td>
     <td align="center" width="50%">
       <img src="./assets/screenshots/menu-leon.png" alt="Leon Kennedy & Pack" width="100%" /><br />
-      <sub>Leon S. Kennedy, Dr. Doom & Heather Mason</sub>
+      <sub><b>Starting Grid</b> — Leon S. Kennedy, Dr. Doom & Heather Mason</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <img src="./assets/screenshots/race-doom-nitro.png" alt="Dr. Doom Racing with Nitro" width="100%" /><br />
-      <sub>Grand Senora Chase Cam & Zero-Freeze Nitro Glow</sub>
+      <sub><b>Chase Cam</b> — Dr. Doom & Zero-Freeze Nitro Glow Pool</sub>
     </td>
     <td align="center" width="50%">
       <img src="./assets/screenshots/fp-cockpit-doom.png" alt="First-Person Cockpit POV" width="100%" /><br />
-      <sub>First-Person Cockpit — Moving Wheel & IK Gauntlets</sub>
+      <sub><b>First-Person Cockpit</b> — Moving Wheel & Live IK Gauntlets</sub>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
       <img src="./assets/screenshots/online-friends.png" alt="Online Friends Room Code Multiplayer" width="68%" /><br />
-      <sub>Cross-PC Online Multiplayer — Host or Join via 6-Character Room Code</sub>
+      <sub><b>Cross-PC Online Multiplayer</b> — Host or Join via 6-Character Room Code</sub>
     </td>
   </tr>
 </table>
@@ -88,14 +153,14 @@ Pick any of the **4 playable drivers** directly on the start screen — all 4 ra
   <img src="./assets/banner-features.png" alt="Gameplay & Combat Mechanics" width="82%" />
 </div>
 
-- **Expanded Winding 4.5 km Canyon Circuit:** Start/Finish lakeside straight, red-rock S-switchbacks, elevated chasm jump ramp, wide open shoulders, and towering Monument Valley mesas.
-- **Cross-PC Online Multiplayer (`Online Friends`):** Powered by **PeerJS WebRTC DataChannel** (`~20 Hz` live P2P sync). Share a **6-character room code** so friends play full-screen on their own PCs — no split screen required.
-- **Solid Anti-Clipping Collision Physics:**
-  - **3 swept physics sub-steps per frame** with **2-circle front/rear bumper capsules** (`±1.25 m`) against boulders, canyon arches, telegraph poles, curve tire stacks, gantry pillars, wrecks, towers, outposts, barrels, falling rocks, and rival cars.
-  - Permanent solid push-out (never bypassed during damage cooldown) plus a flat road shelf (`lat ∈ [-20 m, +22 m]`) and 4-corner terrain height clamping so cars never sink into hillsides.
-- **Competitive Racing AI:** Tight curve lookahead, active **Boost Pad** and **Jerrycan** targeting, hazard avoidance, balanced rubber-banding, and loop-free stuck recovery.
-- **Combat & Track Events:** Speed boost pads, upgraded 3D welded steel jerrycans (`+45% Fuel / +42% Nitro`), 4D volumetric flaming oil barrels, spike traps, rockslide boulders, and broken chasm jump physics.
-- **3 Camera Modes:** **GTA V Close OTS Chase Cam**, **Far Chase Cam**, and **Unobstructed First-Person Cockpit POV** with an animated `ferrari.glb` steering wheel and live IK forearms matching each driver.
+- **Expanded Winding 4.5 km Canyon Circuit:** Fast lakeside straightaway, inland red-rock S-switchbacks, towering sandstone arches, elevated chasm jump ramp, wide flat desert shoulders, and distant Monument Valley mesas.
+- **Cross-PC Online Multiplayer (`Online Friends`):** Powered by **PeerJS WebRTC DataChannel** (`~20 Hz` live P2P sync). Share a **6-character room code** so friends race full-screen on their own PCs—zero split screen needed. *(Requires internet access between friends' PCs to connect via PeerJS signaling.)*
+- **Solid Anti-Clipping Physics:**
+  - **3 swept physics sub-steps per frame** with **2-circle front/rear bumper capsules** (`±1.25 m`) against boulders, canyon arches, telegraph poles, curve tire stacks, gantry pillars, rusted wrecks, water towers, gas outposts, flaming barrels, falling rocks, and rival cars.
+  - Permanent solid push-out (never bypassed during damage cooldown), flat dry road shelf (`lat ∈ [-20 m, +22 m]`), `±12.74 m` guardrails, and **4-corner terrain height clamping** so cars never sink into hillsides.
+- **Smart Racing AI:** Tight curve lookahead, active **Boost Pad** and **Jerrycan** targeting, multi-lane hazard avoidance, balanced rubber-banding, and guaranteed loop-free recovery.
+- **Interactive Track Hazards & Collectibles:** Scrolling cyan/gold speed **Boost Pads**, upgraded 3D welded steel **Jerrycans** (`+45% Fuel / +42% Nitro`), 4D volumetric flaming oil barrels, spike traps, rock piles, dynamic falling canyon rockslides, and destructible wooden fence posts.
+- **3 Camera Views:** **GTA V Close OTS Chase Cam**, **Far Chase Cam**, and **Unobstructed First-Person Cockpit POV** featuring an articulated `ferrari.glb` steering wheel and live IK forearms matching each character.
 
 ---
 
@@ -103,40 +168,23 @@ Pick any of the **4 playable drivers** directly on the start screen — all 4 ra
   <img src="./assets/banner-graphics.png" alt="Graphics & 3D Tech" width="82%" />
 </div>
 
-Built with **Three.js `0.172.0`**, **WebGL2**, custom **GLSL shaders**, and **scalable graphics presets** (`Low`, `Medium`, `High`, `Ultra 4K` + adaptive resolution scaling):
+Built with **Three.js `0.172.0`**, **WebGL2**, custom **GLSL shaders**, and scalable presets (`Low`, `Medium`, `High`, `Ultra 4K` + adaptive DPR):
 
 | System | Implementation |
 | :--- | :--- |
-| **Procedural Noise Sand** | 512×512 tileable FBM noise, wind ripples, pebbles, roughness, and Sobel normal maps. |
-| **Normal-Mapped Boulders & Cliffs** | Stratified sandstone strata & fracture crevices with triplanar projection. |
-| **Chrome vs. Rust Roughness** | Separate metallic/roughness calibration for mirror Ferrari paint vs. matte rust, rubber & dust. |
-| **Ambient Occlusion** | 8-neighbor terrain concavity AO, boulder vertex base AO, and grounded vehicle contact shadows. |
-| **Soft Directional Shadows** | Player-tracking `PCFSoftShadowMap` rig (optimized `1024–2048` with tight frustum for smooth 4K). |
-| **Subsurface Scattering Flags** | Backlit amber sun transmission through animated tattered checkered gantry banners. |
-| **Planar Water Reflections** | Live mirrored cars, mesas & clouds with airborne refresh guard and fast 3-octave wave normals. |
-| **Underwater Caustics** | Rippling dual-layer caustics across shallow submerged canyon rocks and riverbed. |
-| **Fresnel Rim Lighting** | View-dependent rim highlights on spikes, boulders, and wasteland props. |
+| **Procedural Noise Sand** | 512×512 tileable FBM noise, wind ripples, mineral flecks, roughness & Sobel normal maps. |
+| **Normal-Mapped Boulders & Cliffs** | Stratified sandstone bedding planes & fracture crevices with triplanar projection. |
+| **Chrome vs. Rust Roughness** | Sharp metallic Ferrari paint & chrome vs. matte oxidized rust, rubber & dust. |
+| **Ambient Occlusion** | 8-neighbor canyon crevice AO, boulder vertex base AO & soft grounded chassis contact shadows. |
+| **Soft Directional Shadows** | Player-tracking `PCFSoftShadowMap` rig tuned (`1024–2048`) for crisp shadows at high FPS. |
+| **Subsurface Scattering Flags** | Backlit amber sunlight transmitting through animated tattered checkered gantry banners. |
+| **Planar Water Reflections** | Mirrored cars, clouds & mesas with airborne refresh guard & fast 3-octave wave normals. |
+| **Underwater Caustics** | Dual-layer rippling caustics dancing over shallow submerged canyon rocks & riverbed. |
+| **Fresnel Rim Lighting** | View-dependent rim glow tracing rock ridges, spikes & metallic props. |
 | **Volumetric Clouds & Dust Fog** | Multi-layer backlit cumulus/cirrus sky dome feeding HDR `PMREM` env maps + height-based dust haze. |
 | **Zero-Freeze Emissive Nitro** | Precompiled additive plasma exhaust cones + road glow pool decals (no `PointLight` stalls). |
-| **ACES Filmic Tone Mapping** | Balanced HDR highlights & canyon shadows with optional half-res selective `UnrealBloomPass`. |
-| **Performance Optimizations** | Draco-compressed shared GLB vehicles, instanced 3D flora, reduced boulder tris, and adaptive DPR. |
-
----
-
-<div align="center">
-  <img src="./assets/banner-cars.png" alt="Vehicle & Driver Roster" width="82%" />
-</div>
-
-All 6 racers use real 3D **Draco-compressed `ferrari.glb`** convertibles with articulated steering wheels, spinning wheels, dynamic brake lights, and open-top 3D drivers:
-
-| Driver | Car Paint | Role | Top Speed | Armor Mult | Personality |
-| :--- | :--- | :--- | :---: | :---: | :--- |
-| **ARTHUR MORGAN** | Obsidian Black Leather | **Default Player** | `84` | `1.25×` | Outlaw V8 |
-| **DR. DOOM** | Latverian Emerald | Playable / Rival | `82` | `1.85×` | Enforcer |
-| **HEATHER MASON** | Cream Pearl White | Playable / Rival | `82` | `1.50×` | Speedster |
-| **LEON KENNEDY** | Espresso Bomber Brown | Playable / Rival | `81` | `1.60×` | Drifter |
-| **IRON JAW** | Olive Rust | Rival AI | `75` | `1.75×` | Blocker |
-| **VIPER** | Gold Rally | Rival AI | `82` | `1.52×` | Opportunist |
+| **ACES Filmic Tone Mapping** | Balanced HDR highlights & deep desert shadows with half-res selective `UnrealBloomPass` on High/Ultra. |
+| **FPS Optimizations** | Shared Draco-compressed GLB geometry, instanced 3D desert flora, reduced boulder tris, 3-octave water & adaptive DPR. |
 
 ---
 
@@ -156,7 +204,22 @@ All 6 racers use real 3D **Draco-compressed `ferrari.glb`** convertibles with ar
 | `M` | Mute / Unmute Audio |
 | `ESC` / `P` | Pause & Open Settings (`Low` / `Medium` / `High` / `Ultra 4K`) |
 
-*Touch controls appear automatically on mobile and tablet screens.*
+*Touch controls appear automatically on mobile and tablet devices.*
+
+### In-Game HUD
+- **Top-Left:** Lap counter (`1/3`), live race timer, rivals remaining (`5/5`), and live **FPS** monitor.
+- **Top-Right:** Quick `Settings`, `Cam`, and `SFX On/Off` buttons + live race **Position** (`1/6`).
+- **Right Panel:** Live 6-driver standings with real-time armor health bars.
+- **Bottom-Left:** Track minimap tracking all 6 vehicles in real time.
+- **Bottom-Right:** Fuel, Armor & Nitro bars + analog MPH speedometer, gear badge & surface indicator (`HARDPACK`, `SAND`, `ROCK`, `STEEL`).
+
+---
+
+<div align="center">
+  <img src="./assets/banner-audio.png" alt="Audio Engine" width="82%" />
+</div>
+
+All audio works instantly out of the box via the built-in **Web Audio API** procedural synthesizer (layered V8 engine pitch & gear shifts, tire screech, sand/gravel foley, spatialized crashes, canyon wind ambience, and honor/outlaw stingers). Volume sliders for Master, V8 Engine, Impacts/SFX, Music, and Canyon Wind live inside **Settings → Audio** (along with optional custom MP3 replacement).
 
 ---
 
@@ -168,15 +231,14 @@ All 6 racers use real 3D **Draco-compressed `ferrari.glb`** convertibles with ar
 Open **[https://aagnesh067.github.io/wasteland-run/](https://aagnesh067.github.io/wasteland-run/)** in any modern desktop or mobile browser.
 
 ### Run Locally (Vite)
-```bash
+```powershell
 git clone https://github.com/aagnesh067/wasteland-run.git
 cd wasteland-run
 npm install
 npm run build
+Start-Process "http://127.0.0.1:4173"
 npx vite preview --port 4173 --strictPort --host 127.0.0.1
 ```
-
-Then open **`http://127.0.0.1:4173`** in Chrome or Edge.
 
 ### Repository Structure
 
@@ -190,13 +252,13 @@ wasteland-run/
 │   ├── assets/models/ferrari.glb     # Draco-compressed Ferrari 458 Spider 3D model
 │   └── draco/gltf/                   # Local Draco WASM decoders
 ├── src/
-│   ├── config.js                     # Track spline, presets & 6-driver roster
+│   ├── config.js                     # Track spline, graphics presets & 6-driver roster
 │   ├── main.js                       # Game loop, cameras, P2P sync & shader precompile
 │   ├── styles.css                    # Glass-steel UI stylesheet
 │   ├── core/                         # audio, multiplayer (PeerJS), noise, settings
 │   ├── rendering/                    # WebGL2 ACES engine, bloom & VFX particles
 │   ├── ui/                           # HUD telemetry & menu/modal controller
-│   ├── vehicles/                     # GLB loader, Doom/Arthur/Heather/Leon avatars, AI, physics
+│   ├── vehicles/                     # GLB loader, Arthur/Doom/Heather/Leon avatars, AI, physics
 │   └── world/                        # Track, terrain, water, sky, textures, props, hazards
 └── assets/
     ├── banner-*.png                  # Chinese Rocks section banners
@@ -205,5 +267,5 @@ wasteland-run/
 ```
 
 <div align="center">
-<sub>Built with Three.js, Vite, WebGL2, GLSL shaders, PeerJS WebRTC, and Web Audio API.</sub>
+<sub>Built with Three.js, Vite, WebGL2, custom GLSL shaders, PeerJS WebRTC, and Web Audio API.<br />Fan-made crossover showcase — character likenesses belong to their respective owners (Rockstar Games, Marvel Studios, Konami, Capcom).</sub>
 </div>
