@@ -67,10 +67,10 @@ Select any of the **4 playable drivers** directly on the main menu before hittin
 </div>
 
 **Character Bio:**  
-A seasoned, battle-hardened enforcer of the **Van der Linde gang**, raised on the frontier since boyhood by Dutch van der Linde. Beneath his sharp sarcasm, rugged stubble, and black leather duster lies a fiercely loyal gunslinger torn between a dying code of outlaw honor and his own conscience. Cool under pressure and relentless behind the wheel, Arthur never backs down from a fight—whether it's on horseback in Valentine or flat-out through Grand Senora Canyon.
+Orphaned young and taken in by **Dutch van der Linde** and **Hosea Matthews**, **Arthur Morgan** grew up on the open frontier as the Van der Linde gang's sharpest, most dependable senior enforcer. Behind his weathered gambler hat, light-blue striped work shirt, black neckerchief, and gruff deadpan humor lies a conflicted soul: a ruthless gunslinger, tracker, and brawler who secretly sketches wildlife in his journal and carries deep guilt over the life he has lived. On the Grand Senora highway, Arthur brings iron-nerved composure, heavy momentum, and zero hesitation when rivals try to run him off the canyon cliff.
 
 **Origin Game Plot (*Red Dead Redemption 2*):**  
-Set in **1899** as the Wild West draws to a close, a botched ferry robbery in **Blackwater** forces the Van der Linde gang into a desperate flight across the American heartland. Pursued relentlessly by Pinkerton detectives, rival gangs, and the creeping march of industrial civilization, Arthur watches Dutch's idealism unravel into paranoia and greed. Facing betrayal, loss, and his own mortality, Arthur must fight to protect the people he cares about and decide what kind of man he wants to be before time runs out.
+Set in **1899** as the American frontier dies under encroaching railroads, industrialists, and federal lawmen, a catastrophic ferry heist in **Blackwater** forces the Van der Linde gang to flee across snowbound mountains, bayous, and frontier towns with a massive price on their heads. As **Pinkerton** agents close in and rivals like the O'Driscolls strike, Arthur watches Dutch slowly abandon every principle they once lived by—trading loyalty for paranoia, manipulation, and bloodshed under **Micah Bell**'s influence. Struck by **tuberculosis** and forced to confront his own mortality, Arthur fights a final desperate battle to save **John Marston** and his family, choosing redemption and sacrifice as the gang tears itself apart in Beaver Hollow.
 
 <br clear="right" />
 
@@ -100,10 +100,10 @@ Set in **1899** as the Wild West draws to a close, a botched ferry robbery in **
 </div>
 
 **Character Bio:**  
-Supreme monarch of **Latveria**, supreme intellect, and master of both bleeding-edge science and forbidden dark sorcery. Clad in forged gunmetal plate beneath an emerald hooded cloak pinned by twin iron clasp medallions and chain, **Victor von Doom** accepts no equal and bows to no law. Inside the cockpit he is an unstoppable armored ram—heaviest chassis on the grid (`2250 kg`), boss-tier durability, and cold, calculated aggression.
+Supreme sovereign of **Latveria**, unmatched polymath, and master of both bleeding-edge quantum science and forbidden dark sorcery. Scarred, unyielding, and obsessed with absolute order, **Victor von Doom** seals himself inside forged gunmetal plate beneath an emerald hooded cloak fastened by twin engraved iron medallions and chain. Doom views every hero, god, and rival racer as beneath him—and inside **OUTLAW RUN** he pilots the heaviest, most armored machine on the grid (`2250 kg`, `1.85×` durability), crushing weaker cars out of his racing line without breaking stride.
 
 **Origin Story Plot (*Avengers: Doomsday*):**  
-As the fragile fabric of the multiverse fractures under converging threats and collapsing realities, **Doctor Doom** steps out of the shadows not as a mere conqueror, but as a ruthless sovereign convinced only *his* iron will can preserve order from total annihilation. Wielding unmatched intellect, arcane mastery, and devastating armor, Doom forces Earth's mightiest heroes into an existential reckoning where survival, power, and sacrifice collide across universes.
+With the multiverse fracturing from unchecked **incursions** across dying realities, **Doctor Doom** emerges as the ultimate existential threat—rejecting half-measures to seize absolute control over time and existence itself. In a devastating opening strike that shatters the cosmic balance, **Doom tracks down and kills Loki**, tearing the **God of Stories** from the **Yggdrasil multiversal throne** at the Citadel at the End of Time so no god stands above his will. Armed with stolen temporal power, forbidden sorcery, and unbreakable titanium armor, Doom forces the **Avengers**, **Fantastic Four**, and **X-Men** into a desperate, all-out war across collapsing worlds where survival demands unthinkable sacrifice.
 
 <br clear="right" />
 
@@ -133,10 +133,10 @@ As the fragile fabric of the multiverse fractures under converging threats and c
 </div>
 
 **Character Bio:**  
-An ordinary seventeen-year-old with sharp wit, stubborn courage, and a refusal to play the victim—even when nightmares turn real. Wearing her unmistakable white sleeveless vest, bright orange turtleneck, short messy blonde bob, and pocket flashlight clipped to her chest, Heather trades hesitation for razor-sharp reflexes and fearless cornering speed.
+Quick-tongued, fiercely independent, and tougher than anyone gives her credit for, **Heather Mason** is a seventeen-year-old thrown headfirst into unimaginable psychological horror—and meeting it with grit, sarcasm, and survival instinct. Instantly recognizable in her cream sleeveless zippered vest, bright orange turtleneck, choppy blonde bob, and circular chrome pocket flashlight clipped to her chest, Heather refuses to kneel before cults, monsters, or armored warlords. On the track she boasts the **sharpest handling (`1.12`)** in the roster, threading tight canyon switchbacks and dodging hazards at blistering speed.
 
 **Origin Game Plot (*Silent Hill 3*):**  
-Seventeen years after the terrifying events of the original *Silent Hill*, **Heather Mason**'s ordinary afternoon at a local shopping mall spirals into a living nightmare when the world rusts over into blood-soaked monsters and shifting **Otherworld** hallways. Guided home only to suffer a devastating personal loss, she discovers she is the reincarnation of **Alessa Gillespie**, hunted by the cultist **Claudia Wolf** to birth a twisted "god." To avenge her father and reclaim her identity, Heather fights straight through the fog and darkness of Silent Hill itself.
+Seventeen years after **Harry Mason** escaped Silent Hill with an infant girl, **Heather**'s ordinary afternoon at Central Square Shopping Center shatters when the world peels away into rusted grating, blood-soaked walls, and nightmarish creatures of the **Otherworld**. Returning home only to find her beloved father murdered on the orders of **Claudia Wolf**, Heather learns the horrifying truth of her birth: she is the reincarnation of **Alessa Gillespie**, carrying the dormant seed of **The Order's** twisted "god" inside her. Refusing to surrender or break, Heather travels back into the fog-choked streets of Silent Hill with detective **Douglas Cartland**, confronting **Valtiel**, her own dark past, and Claudia's fanaticism to avenge her father and reclaim her life as Heather.
 
 <br clear="right" />
 
@@ -166,10 +166,10 @@ Seventeen years after the terrifying events of the original *Silent Hill*, **Hea
 </div>
 
 **Character Bio:**  
-Once a rookie cop who survived his very first night on the job in Raccoon City, **Leon S. Kennedy** is now an elite U.S. government special agent hardened by relentless tactical training. Clad in his iconic shearling-lined brown leather bomber jacket, dark tactical tee, and fingerless gloves, Leon drives with surgical precision—cool under fire, lethal in high-speed drifts, and impossible to shake off your tail.
+Six years removed from surviving the nightmare of Raccoon City on his very first day as a rookie police officer, **Leon S. Kennedy** has been forged by brutal U.S. government black-ops training into a razor-sharp special agent. Beneath his iconic ash-blonde curtain bangs, dark tactical shirt, brown shearling bomber jacket, and cold dry one-liners lies a haunted survivor who carries the weight of every life he couldn't save—yet never freezes when the odds turn impossible. Behind the wheel, Leon pairs aggressive high-speed drifts with icy composure through flames, spike strips, and canyon jumps.
 
 **Origin Game Plot (*Resident Evil 4 Remake*):**  
-Six years after the biological catastrophe in **Raccoon City**, **Leon** is dispatched on a solo mission to a remote, fog-shrouded village in rural Europe to rescue **Ashley Graham**, the kidnapped daughter of the U.S. President. What begins as a search-and-rescue operation explodes into a fight for survival against the parasitic **Las Plagas** cult, **Los Iluminados**, and ruthless mercenaries lurking behind every castle wall and shadowed forest trail.
+Sent alone to a fog-drenched mountain village in rural Spain to rescue **Ashley Graham**, the kidnapped daughter of the U.S. President, Leon expects a covert extraction—and instead walks straight into a living bioweapon nightmare. Infected villagers controlled by the ancient **Las Plagas** parasite, relentless fanatics of **Los Iluminados** led by **Osmund Saddler**, mutated horrors in **Salazar Castle**, and a brutal knife showdown against his former mentor **Jack Krauser** push Leon to the edge. Fighting shoulder-to-shoulder with the enigmatic **Ada Wong** and **Luis Serra**, Leon battles through collapsing mines and research labs to purge the parasite, rescue Ashley, and escape before the island detonates.
 
 <br clear="right" />
 
