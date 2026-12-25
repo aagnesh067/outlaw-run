@@ -14,107 +14,97 @@ function finalizeCanvasTex(c) {
 }
 
 // =============================================================================
-// 1. ARTHUR MORGAN — Red Dead Redemption 2
+// 1. ARTHUR MORGAN — Red Dead Redemption 2 (Classic Gunslinger Roblox Avatar)
+//    Iconic dark-brown leather cowboy hat w/ rope band, light-blue vertical
+//    striped shirt, suspenders, black neckerchief, satchel strap & serious face!
 // =============================================================================
 function makeArthurFaceTex() {
   const c = document.createElement('canvas'); c.width = 256; c.height = 256;
   const g = c.getContext('2d');
-  // Rugged tanned western skin
+  // Classic warm pale-peach Roblox skin matching uploaded avatar
   const bg = g.createLinearGradient(0, 0, 0, 256);
-  bg.addColorStop(0, '#c28d6b'); bg.addColorStop(0.55, '#b87f5d'); bg.addColorStop(1, '#9d6a4d');
+  bg.addColorStop(0, '#eac3a3'); bg.addColorStop(0.65, '#e2b591'); bg.addColorStop(1, '#cf9e78');
   g.fillStyle = bg; g.fillRect(0, 0, 256, 256);
 
-  // Subtle weathered forehead lines & sun-weathered cheeks
-  g.strokeStyle = 'rgba(72,42,26,0.34)'; g.lineWidth = 3;
-  g.beginPath(); g.moveTo(64, 58); g.quadraticCurveTo(128, 52, 192, 58); g.stroke();
-  g.beginPath(); g.moveTo(76, 72); g.quadraticCurveTo(128, 67, 180, 72); g.stroke();
-  g.fillStyle = 'rgba(155,72,56,0.20)';
-  g.beginPath(); g.ellipse(70, 140, 34, 20, 0, 0, Math.PI * 2); g.fill();
-  g.beginPath(); g.ellipse(186, 140, 34, 20, 0, 0, Math.PI * 2); g.fill();
+  // Subtle furrowed eyebrows
+  g.fillStyle = '#3b281c';
+  g.fillRect(72, 82, 42, 10);
+  g.fillRect(142, 82, 42, 10);
 
-  // Heavy brown eyebrows
-  g.fillStyle = '#332215';
-  g.fillRect(42, 88, 62, 14);
-  g.fillRect(152, 88, 62, 14);
-
-  // Intense blue-grey narrowed cowboy eyes
-  for (const cx of [74, 182]) {
-    g.fillStyle = '#e4e0d8';
-    g.fillRect(cx - 22, 108, 44, 14);
-    g.fillStyle = '#4e6f7c';
-    g.beginPath(); g.arc(cx, 115, 7.5, 0, Math.PI * 2); g.fill();
-    g.fillStyle = '#111618';
-    g.beginPath(); g.arc(cx, 115, 3.5, 0, Math.PI * 2); g.fill();
-    g.strokeStyle = '#3a2216'; g.lineWidth = 4;
-    g.beginPath(); g.moveTo(cx - 24, 108); g.lineTo(cx + 24, 108); g.stroke();
+  // Classic small Roblox rectangular eyes with blue-grey iris
+  for (const cx of [98, 158]) {
+    g.fillStyle = '#182028';
+    g.fillRect(cx - 10, 98, 20, 22);
+    g.fillStyle = '#487696';
+    g.fillRect(cx - 7, 103, 14, 14);
+    g.fillStyle = '#101418';
+    g.fillRect(cx - 4, 106, 8, 8);
   }
 
-  // Sculpted rugged nose bridge & nostrils
-  g.fillStyle = 'rgba(198,136,102,0.55)'; g.fillRect(114, 100, 28, 56);
-  g.fillStyle = 'rgba(84,46,28,0.45)';
-  g.fillRect(110, 152, 12, 8); g.fillRect(134, 152, 12, 8);
+  // Classic serious slight frown line mouth (matches uploaded avatar!)
+  g.strokeStyle = '#1e1612';
+  g.lineWidth = 6;
+  g.beginPath();
+  g.moveTo(86, 174);
+  g.quadraticCurveTo(128, 162, 170, 170);
+  g.stroke();
 
-  // Thick rugged stubble beard & mustache (matches RDR2 photo!)
-  g.fillStyle = 'rgba(54,36,22,0.52)';
-  g.fillRect(28, 162, 200, 94);
-  g.fillRect(24, 138, 28, 60);
-  g.fillRect(204, 138, 28, 60);
-  for (let i = 0; i < 650; i++) {
-    const bx = 24 + Math.random() * 208;
-    const by = 160 + Math.random() * 94;
-    g.fillStyle = i % 3 === 0 ? 'rgba(92,68,46,0.55)' : 'rgba(32,21,12,0.62)';
-    g.fillRect(bx, by, 2, 4);
-  }
-
-  // Serious firm mouth
-  g.fillStyle = '#6c3e32'; g.fillRect(92, 184, 72, 10);
-  g.strokeStyle = '#361b12'; g.lineWidth = 3;
-  g.beginPath(); g.moveTo(88, 189); g.lineTo(168, 189); g.stroke();
-
-  // Subtle inked rim
-  g.strokeStyle = 'rgba(28,18,12,0.55)'; g.lineWidth = 6; g.strokeRect(3, 3, 250, 250);
   return finalizeCanvasTex(c);
 }
 
-function makeArthurCoatTex() {
+function makeArthurShirtTex() {
   const c = document.createElement('canvas'); c.width = 256; c.height = 256;
   const g = c.getContext('2d');
-  // Weathered black leather gunslinger duster
-  const bg = g.createLinearGradient(0, 0, 256, 256);
-  bg.addColorStop(0, '#1c1d20'); bg.addColorStop(0.5, '#121316'); bg.addColorStop(1, '#222120');
-  g.fillStyle = bg; g.fillRect(0, 0, 256, 256);
-
-  // Subtle worn leather grain & shoulder scuffs
-  for (let i = 0; i < 900; i++) {
-    g.fillStyle = i % 2 === 0 ? 'rgba(255,255,255,0.03)' : 'rgba(0,0,0,0.22)';
-    g.fillRect(Math.random() * 256, Math.random() * 256, 3, 2);
+  // Light blue-and-white vertical striped western shirt (exact match to uploaded avatar!)
+  g.fillStyle = '#92b0c8';
+  g.fillRect(0, 0, 256, 256);
+  for (let x = 0; x < 256; x += 12) {
+    g.fillStyle = x % 24 === 0 ? 'rgba(232,240,248,0.52)' : 'rgba(58,86,112,0.22)';
+    g.fillRect(x, 0, 5, 256);
   }
-  // Open collar + iconic knotted BLACK NECKERCHIEF/BANDANA
-  g.fillStyle = '#090a0c';
-  g.beginPath(); g.moveTo(76, 0); g.lineTo(180, 0); g.lineTo(148, 92); g.lineTo(108, 92); g.closePath(); g.fill();
-  g.strokeStyle = '#303236'; g.lineWidth = 6;
-  g.beginPath(); g.moveTo(64, 4); g.lineTo(104, 108); g.stroke();
-  g.beginPath(); g.moveTo(192, 4); g.lineTo(152, 108); g.stroke();
-  g.fillStyle = '#050608';
-  g.beginPath(); g.moveTo(116, 62); g.lineTo(142, 62); g.lineTo(150, 148); g.lineTo(126, 166); g.lineTo(112, 144); g.closePath(); g.fill();
 
-  // Wide folded black leather lapels
-  g.strokeStyle = '#2d2f34'; g.lineWidth = 10;
-  g.beginPath(); g.moveTo(42, 0); g.lineTo(96, 130); g.lineTo(96, 256); g.stroke();
-  g.beginPath(); g.moveTo(214, 0); g.lineTo(160, 130); g.lineTo(160, 256); g.stroke();
+  // Subtle fabric fold shadows
+  g.fillStyle = 'rgba(28,46,66,0.18)';
+  g.fillRect(0, 0, 256, 16);
 
-  // Diagonal worn brown leather satchel strap
-  g.strokeStyle = '#4e3522'; g.lineWidth = 22;
-  g.beginPath(); g.moveTo(30, 0); g.lineTo(222, 256); g.stroke();
-  g.strokeStyle = '#24160c'; g.lineWidth = 3;
-  g.beginPath(); g.moveTo(20, 0); g.lineTo(212, 256); g.stroke();
-  g.beginPath(); g.moveTo(40, 0); g.lineTo(232, 256); g.stroke();
-
-  // Brass buttons
-  g.fillStyle = '#b48a3e';
-  for (const by of [154, 198, 238]) {
-    g.beginPath(); g.arc(108, by, 5, 0, Math.PI * 2); g.fill();
+  // Shirt placket buttons
+  g.fillStyle = '#d8dee4';
+  for (const by of [98, 134, 170, 206]) {
+    g.beginPath(); g.arc(128, by, 4, 0, Math.PI * 2); g.fill();
   }
+
+  // Brown-and-cream vertical western SUSPENDERS + brass clips
+  for (const sx of [52, 184]) {
+    g.fillStyle = '#3b2e26';
+    g.fillRect(sx, 0, 20, 232);
+    g.fillStyle = '#d4c4ac';
+    g.fillRect(sx + 6, 0, 8, 232);
+    g.fillStyle = '#c89b3c';
+    g.fillRect(sx - 2, 212, 24, 16);
+  }
+
+  // Diagonal worn brown leather satchel strap across chest
+  g.strokeStyle = '#5a3319';
+  g.lineWidth = 14;
+  g.beginPath(); g.moveTo(22, 0); g.lineTo(226, 236); g.stroke();
+  g.strokeStyle = '#2d1608';
+  g.lineWidth = 2;
+  g.beginPath(); g.moveTo(15, 0); g.lineTo(219, 236); g.stroke();
+
+  // Iconic knotted BLACK NECKERCHIEF/BANDANA at throat
+  g.fillStyle = '#181a1e';
+  g.beginPath(); g.moveTo(74, 0); g.lineTo(182, 0); g.lineTo(148, 48); g.lineTo(108, 48); g.closePath(); g.fill();
+  g.fillStyle = '#26292e';
+  g.beginPath(); g.moveTo(114, 34); g.lineTo(144, 34); g.lineTo(150, 92); g.lineTo(128, 114); g.lineTo(108, 90); g.closePath(); g.fill();
+
+  // Western brown leather belt + brass oval buckle at bottom waist
+  g.fillStyle = '#5c381f';
+  g.fillRect(0, 224, 256, 32);
+  g.fillStyle = '#c8a038';
+  g.beginPath(); g.ellipse(128, 240, 24, 13, 0, 0, Math.PI * 2); g.fill();
+  g.fillStyle = '#3c2210';
+  g.beginPath(); g.ellipse(128, 240, 14, 7, 0, 0, Math.PI * 2); g.fill();
+
   return finalizeCanvasTex(c);
 }
 
@@ -123,33 +113,38 @@ export function buildArthurMorganDriver() {
   grp.position.set(0.36, 0.50, -0.14);
 
   const faceTex = makeArthurFaceTex();
-  const coatTex = makeArthurCoatTex();
-  const skinMat = new THREE.MeshStandardMaterial({ color: 0xb88160, roughness: 0.78 });
-  const coatMat = new THREE.MeshStandardMaterial({ map: coatTex, roughness: 0.62, metalness: 0.16 });
-  const sleeveMat = new THREE.MeshStandardMaterial({ color: 0x16171a, roughness: 0.60, metalness: 0.18 });
-  const hairMat = new THREE.MeshStandardMaterial({ color: 0x3b2a1e, roughness: 0.88 });
-  const scarfMat = new THREE.MeshStandardMaterial({ color: 0x0a0b0d, roughness: 0.85 });
+  const shirtTex = makeArthurShirtTex();
+  const skinMat = new THREE.MeshStandardMaterial({ color: 0xe4ba96, roughness: 0.72 });
+  const shirtMat = new THREE.MeshStandardMaterial({ map: shirtTex, roughness: 0.80 });
+  const rolledSleeveMat = new THREE.MeshStandardMaterial({ color: 0x8da9c2, roughness: 0.82 });
+  const hairMat = new THREE.MeshStandardMaterial({ color: 0x3a2414, roughness: 0.88 });
+  const hatLeatherMat = new THREE.MeshStandardMaterial({ color: 0x261810, roughness: 0.74, metalness: 0.12 });
+  const ropeBandMat = new THREE.MeshStandardMaterial({ color: 0x5c3e26, roughness: 0.86 });
+  const scarfMat = new THREE.MeshStandardMaterial({ color: 0x1a1d22, roughness: 0.85 });
 
-  // Torso (worn black leather duster + neckerchief + satchel strap)
-  const torso = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.42, 0.22), coatMat);
+  // Torso (blue striped western shirt + suspenders + neckerchief + belt)
+  const torso = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.42, 0.22), shirtMat);
   torso.position.set(0, 0.21, -0.01); torso.rotation.x = 0.08; torso.castShadow = true;
   grp.add(torso);
 
-  // Rolled black neckerchief knot at collar
-  const knot = new THREE.Mesh(new THREE.TorusGeometry(0.14, 0.042, 8, 14), scarfMat);
+  // Knotted black bandana ring around neck
+  const knot = new THREE.Mesh(new THREE.TorusGeometry(0.14, 0.036, 8, 14), scarfMat);
   knot.rotation.x = Math.PI * 0.48; knot.position.set(0, 0.42, 0.01);
   grp.add(knot);
 
-  // Black leather arms
+  // Rolled-up light blue shirt sleeves + bare pale-peach Roblox hands
   for (const sx of [-0.295, 0.295]) {
-    const arm = new THREE.Mesh(new THREE.BoxGeometry(0.165, 0.40, 0.165), sleeveMat);
-    arm.position.set(sx * 0.90, 0.30, 0.16);
-    arm.rotation.x = -Math.PI * 0.36; arm.rotation.z = sx > 0 ? 0.14 : -0.14;
-    arm.castShadow = true;
-    grp.add(arm);
+    const upper = new THREE.Mesh(new THREE.BoxGeometry(0.155, 0.22, 0.155), rolledSleeveMat);
+    upper.position.set(sx * 0.90, 0.31, 0.10);
+    upper.rotation.x = -Math.PI * 0.36; upper.rotation.z = sx > 0 ? 0.14 : -0.14;
+    upper.castShadow = true; grp.add(upper);
+    const forearm = new THREE.Mesh(new THREE.BoxGeometry(0.135, 0.20, 0.135), skinMat);
+    forearm.position.set(sx * 0.84, 0.36, 0.28);
+    forearm.rotation.x = -Math.PI * 0.36;
+    forearm.castShadow = true; grp.add(forearm);
   }
 
-  // Head + swept brown medium-length RDR2 hair!
+  // Head + messy brown side hair + ICONIC ARTHUR MORGAN COWBOY HAT!
   const headPivot = new THREE.Group();
   headPivot.position.set(0, 0.44, 0.0);
   const headMats = [
@@ -161,16 +156,42 @@ export function buildArthurMorganDriver() {
   head.position.set(0, 0.16, 0.02); head.castShadow = true;
   headPivot.add(head);
 
-  // Layered swept brown hair crown + parted front bangs + back locks
-  const crown = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.11, 0.31), hairMat);
-  crown.position.set(0, 0.30, 0.0); headPivot.add(crown);
-  for (const [bx, rz] of [[-0.08, 0.26], [0.06, -0.22]]) {
-    const lock = new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.075, 0.09), hairMat);
-    lock.position.set(bx, 0.27, 0.145); lock.rotation.z = rz;
-    headPivot.add(lock);
+  // Shaggy dark-brown sideburns/locks tucked under hat brim
+  for (const sx of [-0.15, 0.15]) {
+    const sideHair = new THREE.Mesh(new THREE.BoxGeometry(0.055, 0.18, 0.24), hairMat);
+    sideHair.position.set(sx, 0.18, -0.02);
+    headPivot.add(sideHair);
   }
-  const hairBack = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.26, 0.10), hairMat);
-  hairBack.position.set(0, 0.18, -0.125); headPivot.add(hairBack);
+  const backHair = new THREE.Mesh(new THREE.BoxGeometry(0.30, 0.18, 0.08), hairMat);
+  backHair.position.set(0, 0.17, -0.13);
+  headPivot.add(backHair);
+
+  // Iconic Arthur Morgan weathered dark-brown LEATHER GAMBLER HAT + rope hatband!
+  const brim = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.35, 0.032, 16), hatLeatherMat);
+  brim.scale.set(1.06, 1.0, 1.18);
+  brim.position.set(0, 0.295, 0.0);
+  brim.castShadow = true;
+  headPivot.add(brim);
+
+  // Slightly upturned cowboy brim edges left & right
+  for (const sx of [-0.28, 0.28]) {
+    const curl = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.04, 0.38), hatLeatherMat);
+    curl.position.set(sx, 0.312, 0.0);
+    curl.rotation.z = sx > 0 ? 0.34 : -0.34;
+    headPivot.add(curl);
+  }
+
+  // Tapered pinched crown + twisted brown rope band
+  const hatCrown = new THREE.Mesh(new THREE.CylinderGeometry(0.145, 0.195, 0.17, 12), hatLeatherMat);
+  hatCrown.scale.set(0.98, 1.0, 1.12);
+  hatCrown.position.set(0, 0.39, -0.01);
+  hatCrown.castShadow = true;
+  headPivot.add(hatCrown);
+
+  const ropeBand = new THREE.Mesh(new THREE.TorusGeometry(0.192, 0.018, 6, 18).rotateX(Math.PI / 2), ropeBandMat);
+  ropeBand.scale.set(0.99, 1.0, 1.12);
+  ropeBand.position.set(0, 0.32, -0.01);
+  headPivot.add(ropeBand);
 
   grp.add(headPivot);
   return { driverGroup: grp, headPivot, capeMesh: null };
@@ -327,38 +348,35 @@ export function buildHeatherMasonDriver() {
 }
 
 // =============================================================================
-// 3. LEON S. KENNEDY — Resident Evil 4 Remake
+// 3. LEON S. KENNEDY — Resident Evil 4 Remake (Roblox Smirking Look!)
 // =============================================================================
 function makeLeonFaceTex() {
   const c = document.createElement('canvas'); c.width = 256; c.height = 256;
   const g = c.getContext('2d');
-  // Fair clean sculpted skin
+  // Smooth fair-peach Roblox skin matching uploaded avatar
   const bg = g.createLinearGradient(0, 0, 0, 256);
-  bg.addColorStop(0, '#dfb89b'); bg.addColorStop(0.6, '#d1a484'); bg.addColorStop(1, '#ba8c6d');
+  bg.addColorStop(0, '#eac3a3'); bg.addColorStop(0.65, '#ddb18e'); bg.addColorStop(1, '#c89c78');
   g.fillStyle = bg; g.fillRect(0, 0, 256, 256);
 
-  // Determined sharp angled brows
-  g.fillStyle = '#5c462e';
-  g.beginPath(); g.moveTo(42, 88); g.lineTo(108, 102); g.lineTo(106, 112); g.lineTo(42, 98); g.closePath(); g.fill();
-  g.beginPath(); g.moveTo(214, 88); g.lineTo(148, 102); g.lineTo(150, 112); g.lineTo(214, 98); g.closePath(); g.fill();
+  // Classic Roblox angled dark brows
+  g.fillStyle = '#181412';
+  g.beginPath(); g.moveTo(64, 88); g.lineTo(116, 98); g.lineTo(114, 108); g.lineTo(64, 98); g.closePath(); g.fill();
+  g.beginPath(); g.moveTo(192, 88); g.lineTo(140, 98); g.lineTo(142, 108); g.lineTo(192, 98); g.closePath(); g.fill();
 
-  // Intense cool blue-grey focused eyes
-  for (const cx of [76, 180]) {
-    g.fillStyle = '#ecebe6'; g.fillRect(cx - 22, 110, 44, 13);
-    g.fillStyle = '#506f86'; g.beginPath(); g.arc(cx, 116, 7.5, 0, Math.PI * 2); g.fill();
-    g.fillStyle = '#12161c'; g.beginPath(); g.arc(cx, 116, 3.8, 0, Math.PI * 2); g.fill();
-    g.strokeStyle = '#382418'; g.lineWidth = 4;
-    g.beginPath(); g.moveTo(cx - 24, 110); g.lineTo(cx + 24, 110); g.stroke();
+  // Simple iconic crisp dark Roblox eyes
+  for (const cx of [98, 158]) {
+    g.fillStyle = '#141210';
+    g.fillRect(cx - 8, 112, 16, 20);
   }
 
-  // Sharp nose bridge & focused mouth
-  g.fillStyle = 'rgba(232,196,170,0.45)'; g.fillRect(116, 102, 24, 52);
-  g.fillStyle = 'rgba(110,68,48,0.40)'; g.fillRect(112, 152, 32, 6);
-  g.fillStyle = '#9c6256'; g.fillRect(96, 184, 64, 9);
-  g.strokeStyle = '#4a2820'; g.lineWidth = 2.5;
-  g.beginPath(); g.moveTo(94, 188); g.lineTo(162, 188); g.stroke();
+  // Signature cocky half-smile smirk (exact match to uploaded Leon Roblox avatar!)
+  g.strokeStyle = '#181412';
+  g.lineWidth = 6;
+  g.beginPath();
+  g.moveTo(86, 174);
+  g.quadraticCurveTo(132, 186, 176, 160);
+  g.stroke();
 
-  g.strokeStyle = 'rgba(42,26,16,0.35)'; g.lineWidth = 5; g.strokeRect(2, 2, 252, 252);
   return finalizeCanvasTex(c);
 }
 
@@ -415,21 +433,21 @@ export function buildLeonKennedyDriver() {
   collar.position.set(0, 0.41, -0.01);
   grp.add(collar);
 
-  // Brown leather bomber sleeves + tan fur cuffs + black fingerless gloves
+  // Brown leather bomber sleeves + tan fur cuffs + bare pale-peach hands (matches uploaded avatar!)
   for (const sx of [-0.295, 0.295]) {
-    const arm = new THREE.Mesh(new THREE.BoxGeometry(0.17, 0.34, 0.17), sleeveMat);
-    arm.position.set(sx * 0.90, 0.30, 0.14);
+    const arm = new THREE.Mesh(new THREE.BoxGeometry(0.165, 0.30, 0.165), sleeveMat);
+    arm.position.set(sx * 0.90, 0.30, 0.12);
     arm.rotation.x = -Math.PI * 0.36; arm.rotation.z = sx > 0 ? 0.14 : -0.14;
     arm.castShadow = true; grp.add(arm);
-    const cuff = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.06, 0.18), furMat);
-    cuff.position.set(sx * 0.84, 0.34, 0.30); cuff.rotation.x = -Math.PI * 0.36;
+    const cuff = new THREE.Mesh(new THREE.BoxGeometry(0.175, 0.045, 0.175), furMat);
+    cuff.position.set(sx * 0.85, 0.34, 0.26); cuff.rotation.x = -Math.PI * 0.36;
     grp.add(cuff);
-    const glove = new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.09, 0.15), gloveMat);
-    glove.position.set(sx * 0.80, 0.36, 0.38); glove.rotation.x = -Math.PI * 0.36;
-    grp.add(glove);
+    const hand = new THREE.Mesh(new THREE.BoxGeometry(0.145, 0.12, 0.145), skinMat);
+    hand.position.set(sx * 0.81, 0.36, 0.35); hand.rotation.x = -Math.PI * 0.36;
+    grp.add(hand);
   }
 
-  // Head + signature RE4R dirty-blonde CURTAIN HAIR!
+  // Head + full swept ash-blonde/olive-brown curtain bangs sweeping over right eye!
   const headPivot = new THREE.Group();
   headPivot.position.set(0, 0.44, 0.0);
   const headMats = [
@@ -441,20 +459,20 @@ export function buildLeonKennedyDriver() {
   head.position.set(0, 0.16, 0.02); head.castShadow = true;
   headPivot.add(head);
 
-  const hairTop = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.10, 0.30), hairMat);
-  hairTop.position.set(0, 0.30, 0.0); headPivot.add(hairTop);
-  // Iconic parted curtain bangs sweeping across BOTH sides of forehead!
+  const hairTop = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.12, 0.32), hairMat);
+  hairTop.position.set(0, 0.305, 0.0); headPivot.add(hairTop);
+  // Long signature asymmetrical side-sweep curtain hair matching uploaded Roblox Leon!
+  const sweepR = new THREE.Mesh(new THREE.BoxGeometry(0.19, 0.22, 0.08), hairMat);
+  sweepR.position.set(-0.08, 0.22, 0.148); sweepR.rotation.z = 0.28; headPivot.add(sweepR);
+  const sweepL = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.21, 0.08), hairMat);
+  sweepL.position.set(0.11, 0.22, 0.145); sweepL.rotation.z = -0.26; headPivot.add(sweepL);
   for (const sx of [-1, 1]) {
-    const curtain = new THREE.Mesh(new THREE.BoxGeometry(0.135, 0.18, 0.068), hairMat);
-    curtain.position.set(sx * 0.095, 0.22, 0.145);
-    curtain.rotation.z = sx * -0.26;
-    headPivot.add(curtain);
-    const sideLock = new THREE.Mesh(new THREE.BoxGeometry(0.068, 0.20, 0.22), hairMat);
-    sideLock.position.set(sx * 0.152, 0.20, 0.02);
+    const sideLock = new THREE.Mesh(new THREE.BoxGeometry(0.075, 0.24, 0.25), hairMat);
+    sideLock.position.set(sx * 0.158, 0.20, 0.01);
     headPivot.add(sideLock);
   }
-  const hairBack = new THREE.Mesh(new THREE.BoxGeometry(0.31, 0.25, 0.10), hairMat);
-  hairBack.position.set(0, 0.18, -0.125); headPivot.add(hairBack);
+  const hairBack = new THREE.Mesh(new THREE.BoxGeometry(0.33, 0.27, 0.10), hairMat);
+  hairBack.position.set(0, 0.18, -0.128); headPivot.add(hairBack);
 
   grp.add(headPivot);
   return { driverGroup: grp, headPivot, capeMesh: null };
@@ -464,7 +482,7 @@ export function buildLeonKennedyDriver() {
 export function getDriverFPPalette(type) {
   if (type === 'doom') return { glove: 0xbec7d0, cuff: 0xcfa032, sleeve: 0x154d29, metal: 0.90 };
   if (type === 'heather') return { glove: 0xdfbda6, cuff: 0xd48418, sleeve: 0xe2c6b0, metal: 0.04 };
-  if (type === 'leon') return { glove: 0x16181c, cuff: 0xc8ad84, sleeve: 0x342116, metal: 0.12 };
-  if (type === 'arthur') return { glove: 0x261a12, cuff: 0x4e3522, sleeve: 0x16171a, metal: 0.12 };
+  if (type === 'leon') return { glove: 0xe2b591, cuff: 0xc8ad84, sleeve: 0x342116, metal: 0.06 };
+  if (type === 'arthur') return { glove: 0xe4ba96, cuff: 0x8da9c2, sleeve: 0x8da9c2, metal: 0.04 };
   return { glove: 0x16181c, cuff: 0x9c3d18, sleeve: 0x1c2026, metal: 0.14 };
 }
